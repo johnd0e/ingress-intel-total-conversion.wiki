@@ -5,10 +5,6 @@
 ### API
 `window.mapDataRequest` ([[map_data_request]])
 
-`urlPortalLL`
-
-`urlPortal`
-
 `window.iitcLoaded`
 
 `window.setupTooltips`
