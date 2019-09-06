@@ -1,5 +1,6 @@
 ### Source
-(artifact.js)[../blob/master/code/boot.js]
+
+[artifact.js](../blob/master/code/boot.js)
 
 ### API
 `window.mapDataRequest` ([[map_data_request]])
