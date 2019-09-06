@@ -1,6 +1,4 @@
 
-[test](../blob/master/code/artifact.js)
-
 [[artifact]]
 
 [[boot]]
