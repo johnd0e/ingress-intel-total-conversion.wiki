@@ -7,7 +7,15 @@
 
 `urlPortalLL`
 
+`urlPortal`
+
 `window.iitcLoaded`
+
+`window.setupTooltips`
+
+`window.oms` (`OverlappingMarkerSpiderfier`)
+
+`window.registerMarkerForOMS`
 
 `window.map` (`L.Map`)
 
@@ -23,13 +31,14 @@
 
 `window.L` = `Leaflet`
 
+`oms` (`OverlappingMarkerSpiderfier`)
+
 `L.Geodesic`
 
 `Leaflet.GoogleMutant`
 
 `autolink`
 
-`oms`
 
 `window.$` = `jquery`
 
@@ -61,6 +70,20 @@
 
 `window.setMapBaseLayer`
 
+`window.setupSidebarToggle`
+
+`window.tooltipClearerHasBeenSetup`
+
+`window.setupTaphold`
+
+`window.setupQRLoadLib`
+
+`window.setupLayerChooserApi`
+
+`window.extendLeaflet`
+
+`window.setupOMS`
+
 ### Related
 `window.setupStyles` can be overridden in [[smartphone]]
 
@@ -69,3 +92,9 @@
 [[request_handling]]
 [[idle]]
 [[map_data_request]]
+[[debugging]]
+[[smartphone]]
+[[extract_niantic_parameters]]
+[[dialog]]
+[[map_data_calc_tools]]
+[[hooks]]
