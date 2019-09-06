@@ -10,16 +10,34 @@
 
 `window.PLAYER`
 
+
+[[boot]]:
+
+`window.HIDDEN_SCROLLBAR_ASSUMED_WIDTH = 20;`
+
+`window.SIDEBAR_WIDTH = 300;`
+
+`window.ON_MOVE_REFRESH = 2.5;  //refresh time to use after a movement event`
+
+[[idle]]
+
+`window.MAX_IDLE_TIME = 15*60; // stop updating map after 15min idling`
+
+`window.REFRESH = 30; // refresh view every 30s (base time)`
+
+[[game_status.js]]
+
+`window.REFRESH_GAME_SCORE = 15*60; // refresh game score every 15 minutes`
+
+[[request_handling]]
+
+`window.MINIMUM_OVERRIDE_REFRESH = 10; //limit on refresh time since previous refresh, limiting repeated move refresh rate`
+
+`window.ZOOM_LEVEL_ADJ = 5; // add 5 seconds per zoom level`
+
+`window.REFRESH = 30; // refresh view every 30s (base time)`
+
 ```js
-// CONFIG OPTIONS ////////////////////////////////////////////////////
-window.REFRESH = 30; // refresh view every 30s (base time)
-window.ZOOM_LEVEL_ADJ = 5; // add 5 seconds per zoom level
-window.ON_MOVE_REFRESH = 2.5;  //refresh time to use after a movement event
-window.MINIMUM_OVERRIDE_REFRESH = 10; //limit on refresh time since previous refresh, limiting repeated move refresh rate
-window.REFRESH_GAME_SCORE = 15*60; // refresh game score every 15 minutes
-window.MAX_IDLE_TIME = 15*60; // stop updating map after 15min idling
-window.HIDDEN_SCROLLBAR_ASSUMED_WIDTH = 20;
-window.SIDEBAR_WIDTH = 300;
 
 // how many pixels to the top before requesting new data
 window.CHAT_REQUEST_SCROLL_TOP = 200;
