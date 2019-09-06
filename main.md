@@ -10,6 +10,20 @@
 
 `window.PLAYER`
 
+`window.COLOR_SELECTED_PORTAL = '#f0f'; // marker-canvas-icon-data.user.js`
+
+`window.COLORS = ['#FF6600', '#0088FF', '#03DC03']; // none, res, enl`
+
+`window.COLORS_LVL = ['#000', '#FECE5A', '#FFA630', '#FF7315', '#E40000', '#FD2992', '#EB26CD', '#C124E0', '#9627F4'];`
+
+```js
+// OTHER MORE-OR-LESS CONSTANTS //////////////////////////////////////
+window.TEAM_NONE = 0;
+window.TEAM_RES = 1;
+window.TEAM_ENL = 2;
+window.TEAM_TO_CSS = ['none', 'res', 'enl'];
+```
+
 
 [[boot]]:
 
@@ -20,6 +34,13 @@
 `window.ON_MOVE_REFRESH = 2.5;  //refresh time to use after a movement event`
 
 `window.CHAT_SHRINKED = 60;`
+
+`window.MIN_ZOOM = 3;`
+
+
+[[map_data_calc_tools]]
+
+`window.MIN_ZOOM = 3;`
 
 
 [[idle]]
@@ -51,8 +72,21 @@
 
 `window.COLORS_MOD = {VERY_RARE: '#b08cff', RARE: '#73a8ff', COMMON: '#8cffbf'};`
 
+
+[[portal_info]]
+
+`window.DEFAULT_PORTAL_IMG = '//commondatastorage.googleapis.com/ingress.com/img/default-portal-image.png';`
+
+
 [[chat]]
 `window.CHAT_REQUEST_SCROLL_TOP = 200;`
+
+
+[[search]]
+
+`//window.NOMINATIM = '//open.mapquestapi.com/nominatim/v1/search.php?format=json&polygon_geojson=1&q=';`
+
+`window.NOMINATIM = '//nominatim.openstreetmap.org/search?format=json&polygon_geojson=1&q=';`
 
 
 [[NONE!]]
@@ -65,22 +99,14 @@ window.FIELD_MU_DISPLAY_AREA_ZOOM_RATIO = 0.001;
 window.FIELD_MU_DISPLAY_POINT_TOLERANCE = 60
 
 window.MOD_TYPE = {RES_SHIELD:'Shield', MULTIHACK:'Multi-hack', FORCE_AMP:'Force Amp', HEATSINK:'Heat Sink', TURRET:'Turret', LINK_AMPLIFIER: 'Link Amp'};
+
+window.SLOT_TO_LAT = [0, Math.sqrt(2)/2, 1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, -1, -Math.sqrt(2)/2];
+window.SLOT_TO_LNG = [1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, -1, -Math.sqrt(2)/2, 0, Math.sqrt(2)/2];
+window.EARTH_RADIUS=6367000;
+window.DEG2RAD = Math.PI / 180;
 ```
 
 ```js
-window.COLOR_SELECTED_PORTAL = '#f0f'; // marker-canvas-icon-data.user.js
-window.COLORS = ['#FF6600', '#0088FF', '#03DC03']; // none, res, enl
-window.COLORS_LVL = ['#000', '#FECE5A', '#FFA630', '#FF7315', '#E40000', '#FD2992', '#EB26CD', '#C124E0', '#9627F4'];
-
-
-
-// min zoom for intel map - should match that used by stock intel
-window.MIN_ZOOM = 3;
-
-window.DEFAULT_PORTAL_IMG = '//commondatastorage.googleapis.com/ingress.com/img/default-portal-image.png';
-//window.NOMINATIM = '//open.mapquestapi.com/nominatim/v1/search.php?format=json&polygon_geojson=1&q=';
-window.NOMINATIM = '//nominatim.openstreetmap.org/search?format=json&polygon_geojson=1&q=';
-
 // INGRESS CONSTANTS /////////////////////////////////////////////////
 // http://decodeingress.me/2012/11/18/ingress-portal-levels-and-link-range/
 window.RESO_NRG = [0, 1000, 1500, 2000, 2500, 3000, 4000, 5000, 6000];
@@ -96,17 +122,6 @@ window.COMPLETION_BONUS = 250; //AP for deploying all resonators on portal
 window.UPGRADE_ANOTHERS_RESONATOR = 65; //AP for upgrading another's resonator
 window.MAX_PORTAL_LEVEL = 8;
 window.MAX_RESO_PER_PLAYER = [0, 8, 4, 4, 4, 2, 2, 1, 1];
-
-// OTHER MORE-OR-LESS CONSTANTS //////////////////////////////////////
-window.TEAM_NONE = 0;
-window.TEAM_RES = 1;
-window.TEAM_ENL = 2;
-window.TEAM_TO_CSS = ['none', 'res', 'enl'];
-
-window.SLOT_TO_LAT = [0, Math.sqrt(2)/2, 1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, -1, -Math.sqrt(2)/2];
-window.SLOT_TO_LNG = [1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, -1, -Math.sqrt(2)/2, 0, Math.sqrt(2)/2];
-window.EARTH_RADIUS=6367000;
-window.DEG2RAD = Math.PI / 180;
 
 // STORAGE ///////////////////////////////////////////////////////////
 // global variables used for storage. Most likely READ ONLY. Proper
