@@ -29,10 +29,18 @@ window.portals = {};
 window.links = {};
 window.fields = {};
 
+window.selectedPortal = null;
+
 // contain current status(on/off) of overlay layerGroups.
 // But you should use isLayerGroupDisplayed(name) to check the status
 window.overlayStatus = {};
 ```
+
+[[misc code parts]]
+
+`window.urlPortal = null;`
+
+`window.urlPortalLL = null;`
 
 
 [[boot]]:
@@ -73,6 +81,8 @@ window.overlayStatus = {};
 `window.ZOOM_LEVEL_ADJ = 5; // add 5 seconds per zoom level`
 
 `window.REFRESH = 30; // refresh view every 30s (base time)`
+
+`window.refreshTimeout = undefined;`
 
 
 [[portal_detail_display]]
@@ -134,18 +144,17 @@ window.COMPLETION_BONUS = 250; //AP for deploying all resonators on portal
 window.UPGRADE_ANOTHERS_RESONATOR = 65; //AP for upgrading another's resonator
 window.MAX_PORTAL_LEVEL = 8;
 window.MAX_RESO_PER_PLAYER = [0, 8, 4, 4, 4, 2, 2, 1, 1];
+```
 
-// STORAGE ///////////////////////////////////////////////////////////
-// global variables used for storage. Most likely READ ONLY. Proper
-// way would be to encapsulate them in an anonymous function and write
-// getters/setters, but if you are careful enough, this works.
-window.refreshTimeout = undefined;
-window.urlPortal = null;
-window.urlPortalLL = null;
-window.selectedPortal = null;
-window.portalRangeIndicator = null;
-window.portalAccessIndicator = null;
+
+[[boot]], [[map_data_render]]
+```js
 //var portalsLayers, linksLayer, fieldsLayer;
 var portalsFactionLayers, linksFactionLayers, fieldsFactionLayers;
-
 ```
+
+[[map_data_render]]
+
+`window.portalRangeIndicator = null;` (and [[utils_misc]])
+
+`window.portalAccessIndicator = null;`
