@@ -1,4 +1,4 @@
-[test](../code/blob/master/code/artifact.js)
+[test](../master/code/blob/master/code/artifact.js)
 
 [[artifact]]
 
