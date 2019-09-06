@@ -34,8 +34,6 @@
 
 [[map_data_request]]
 
-[[oms]]
-
 [[ornaments]]
 
 [[panes]]
