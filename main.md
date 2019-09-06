@@ -22,6 +22,16 @@ window.TEAM_NONE = 0;
 window.TEAM_RES = 1;
 window.TEAM_ENL = 2;
 window.TEAM_TO_CSS = ['none', 'res', 'enl'];
+
+// contain references to all entities loaded from the server. If render limits are hit,
+// not all may be added to the leaflet layers
+window.portals = {};
+window.links = {};
+window.fields = {};
+
+// contain current status(on/off) of overlay layerGroups.
+// But you should use isLayerGroupDisplayed(name) to check the status
+window.overlayStatus = {};
 ```
 
 
@@ -37,6 +47,7 @@ window.TEAM_TO_CSS = ['none', 'res', 'enl'];
 
 `window.MIN_ZOOM = 3;`
 
+`window.mapRunsUserAction = false;`
 
 [[map_data_calc_tools]]
 
@@ -104,6 +115,7 @@ window.SLOT_TO_LAT = [0, Math.sqrt(2)/2, 1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, 
 window.SLOT_TO_LNG = [1, Math.sqrt(2)/2, 0, -Math.sqrt(2)/2, -1, -Math.sqrt(2)/2, 0, Math.sqrt(2)/2];
 window.EARTH_RADIUS=6367000;
 window.DEG2RAD = Math.PI / 180;
+window.resonators = {};
 ```
 
 ```js
@@ -133,19 +145,7 @@ window.urlPortalLL = null;
 window.selectedPortal = null;
 window.portalRangeIndicator = null;
 window.portalAccessIndicator = null;
-window.mapRunsUserAction = false;
 //var portalsLayers, linksLayer, fieldsLayer;
 var portalsFactionLayers, linksFactionLayers, fieldsFactionLayers;
 
-// contain references to all entities loaded from the server. If render limits are hit,
-// not all may be added to the leaflet layers
-window.portals = {};
-window.links = {};
-window.fields = {};
-
-window.resonators = {};
-
-// contain current status(on/off) of overlay layerGroups.
-// But you should use isLayerGroupDisplayed(name) to check the status
-window.overlayStatus = {};
 ```
