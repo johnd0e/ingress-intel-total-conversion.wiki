@@ -19,15 +19,20 @@
 
 `window.ON_MOVE_REFRESH = 2.5;  //refresh time to use after a movement event`
 
+`window.CHAT_SHRINKED = 60;`
+
+
 [[idle]]
 
 `window.MAX_IDLE_TIME = 15*60; // stop updating map after 15min idling`
 
 `window.REFRESH = 30; // refresh view every 30s (base time)`
 
+
 [[game_status.js]]
 
 `window.REFRESH_GAME_SCORE = 15*60; // refresh game score every 15 minutes`
+
 
 [[request_handling]]
 
@@ -37,31 +42,37 @@
 
 `window.REFRESH = 30; // refresh view every 30s (base time)`
 
+
+[[portal_detail_display]]
+
+`window.ACCESS_INDICATOR_COLOR = 'orange';`
+
+`window.RANGE_INDICATOR_COLOR = 'red'`
+
+`window.COLORS_MOD = {VERY_RARE: '#b08cff', RARE: '#73a8ff', COMMON: '#8cffbf'};`
+
+[[chat]]
+`window.CHAT_REQUEST_SCROLL_TOP = 200;`
+
+
+[[NONE!]]
+
 ```js
-
-// how many pixels to the top before requesting new data
-window.CHAT_REQUEST_SCROLL_TOP = 200;
-window.CHAT_SHRINKED = 60;
-
 // Minimum area to zoom ratio that field MU's will display
 window.FIELD_MU_DISPLAY_AREA_ZOOM_RATIO = 0.001;
 
 // Point tolerance for displaying MU's
 window.FIELD_MU_DISPLAY_POINT_TOLERANCE = 60
 
-window.COLOR_SELECTED_PORTAL = '#f0f';
+window.MOD_TYPE = {RES_SHIELD:'Shield', MULTIHACK:'Multi-hack', FORCE_AMP:'Force Amp', HEATSINK:'Heat Sink', TURRET:'Turret', LINK_AMPLIFIER: 'Link Amp'};
+```
+
+```js
+window.COLOR_SELECTED_PORTAL = '#f0f'; // marker-canvas-icon-data.user.js
 window.COLORS = ['#FF6600', '#0088FF', '#03DC03']; // none, res, enl
 window.COLORS_LVL = ['#000', '#FECE5A', '#FFA630', '#FF7315', '#E40000', '#FD2992', '#EB26CD', '#C124E0', '#9627F4'];
-window.COLORS_MOD = {VERY_RARE: '#b08cff', RARE: '#73a8ff', COMMON: '#8cffbf'};
 
 
-window.MOD_TYPE = {RES_SHIELD:'Shield', MULTIHACK:'Multi-hack', FORCE_AMP:'Force Amp', HEATSINK:'Heat Sink', TURRET:'Turret', LINK_AMPLIFIER: 'Link Amp'};
-
-// circles around a selected portal that show from where you can hack
-// it and how far the portal reaches (i.e. how far links may be made
-// from this portal)
-window.ACCESS_INDICATOR_COLOR = 'orange';
-window.RANGE_INDICATOR_COLOR = 'red'
 
 // min zoom for intel map - should match that used by stock intel
 window.MIN_ZOOM = 3;
