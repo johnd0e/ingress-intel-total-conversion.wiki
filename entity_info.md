@@ -1,5 +1,5 @@
 ### API
 
-window.getTeam
+`window.getTeam`
 
-window.teamStringToId
+`window.teamStringToId`
