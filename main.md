@@ -6,7 +6,7 @@
 
 `window.iitcBuildDate`
 
-`window.script_info`
+`window.script_info` (`update-check` + aboutiitc)
 
 `window.PLAYER`
 
